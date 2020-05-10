@@ -1,4 +1,4 @@
-Welcome to the face-detection-deep-learning wiki!
+Welcome to the face-recognition-pipeline-deep learning wiki!
 In this tutorial, we will learn how to use machine learning to detect faces in the image.
 This tutorial is inspired by what is learned in the course Deep Learning: Face Recognition by Adam Geitgey </br>
 
